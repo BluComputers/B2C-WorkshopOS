@@ -112,7 +112,7 @@ form.addEventListener("submit", function(event) {
   if (users[username] && users[username].pin === pin) {
     message.textContent = "Welcome, " + username + ". Signed in as " + users[username].role + ".";
     message.classList.add("success");
-    window.location.href = "https://script.google.com/macros/s/AKfycbyO9w5EW4X7RhSVvYGpKGv0Kl3IkkXyfyTqyrhXxXTr-LRXJ-tCpOMufTjX0oP54Vbc/exec";
+    window.location.href = "https://script.google.com/macros/s/AKfycby4pFvzmKzUdR9oAgY-fGp8uzMVcu8MO-GPsDjbRObDfg26aRgYhdI5YM5jkLovzSnX/exec";
   } else {
     message.textContent = "The username or PIN is incorrect. Please try again.";
     message.classList.add("error");
